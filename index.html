@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 2 - Form Input</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: #f4f6f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100hv;
+        }
+        form {
+            background: #ffffff;
+            padding: 20px 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 350px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #34495e;
+        }
+        .gender{
+            display: inline-block;
+            margin: 5px;
+        }
+        .gender input[type="radio"]{
+            margin-right: 5px;
+        }
+        input,textarea,select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #bdc3c7;
+            outline: none;
+        }
+        input:focus,textarea:focus,select:focus {
+            border-color: #3498db;
+        }
+        .checkbox-group input,
+        .radio-group input {
+            width: auto;
+            margin-right: 5px;
+        }
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #3498db;
+            color: #ffffff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #3498db;
+        }
+    </style>
+</head>
+<body>
+     <form action="#" method="post">
+        <h2>Formulir Pendaftaran</h2>
+
+        <label for="username">Nama Lengkap: </label>
+        <input type="text" id="username" name="username" placeholder="Masukkan nama anda" required>
+
+        <label for="password">Kata Sandi: </label>
+        <input type="password" id="password" name="password" placeholder="Masukkan sandi anda" required>
+     
+        <label for="alamat">Alamat: </label>
+        <textarea id="alamat" id="alamat" name="alamat" placeholder="Masukkan Alamat Anda" required></textarea>
+
+        <div class="radio-group">
+            <label>Jenis Kelamin: </label>
+
+            <label class="gender">
+            <input type="radio" name="jk" value="laki-laki"required>laki-laki
+            </label>
+
+            <label class="gender">
+                <input type="radio" name="jk" value="perempuan">Perempuan
+            </label>
+        </div>
+            
+
+        <div class="checkbox-group">
+            <label>Hobi:</label>
+
+            <label class="hobi">
+            <input type="checkbox" name="hobi" value="membaca">Membaca
+            </label>
+            <label class="hobi">
+            <input type="checkbox" name="hobi" value="menulis">Menulis
+            </label>
+            <label class="hobi">
+            <input type="checkbox" name="hobi" value="bernyanyi">Bernyanyi
+            </label>
+            <label class="hobi">
+            <input type="checkbox" name="hobi" value="olahraga">Olahraga
+            </label>
+        
+        <label for="jurusan">Pilih Jurusan</label>
+        <select id="jurusan" name="jurusan">
+            <option value="TI">Teknologi Informasi</option>
+            <option value="Ilkom">Ilmu Komputer</option>
+        </select>
+
+        <button type="submit">Kirim</button>
+    </form>
+   
+    
+</body>
+</html>
